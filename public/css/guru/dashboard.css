@@ -1,0 +1,9 @@
+body { font-family: 'Fredoka', sans-serif; background-color: #f0f9ff; }
+.nav-item.active { background-color: #3b82f6; color: white; box-shadow: 0 4px 6px -1px rgba(59, 130, 246, 0.5); }
+.nav-item:hover:not(.active) { background-color: #eff6ff; color: #3b82f6; }
+
+/* Modal Animation */
+.modal { transition: opacity 0.25s ease; }
+body.modal-active { overflow-x: hidden; overflow-y: visible !important; }
+.scale-up-center { animation: scale-up-center 0.3s cubic-bezier(0.390, 0.575, 0.565, 1.000) both; }
+@keyframes scale-up-center { 0% { transform: scale(0.5); } 100% { transform: scale(1); } }

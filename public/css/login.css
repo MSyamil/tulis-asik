@@ -1,0 +1,34 @@
+body {
+    font-family: 'Fredoka', 'Comic Sans MS', sans-serif;
+    /* Kunci tinggi layar dan sembunyikan scrollbar */
+    height: 100vh;
+    overflow: hidden;
+    /* Mencegah efek bounce scroll di iOS */
+    overscroll-behavior: none;
+}
+
+/* Animasi Custom */
+@keyframes bounce-slow {
+    0%, 100% { transform: translateY(-5%); }
+    50% { transform: translateY(5%); }
+}
+.animate-bounce-slow {
+    animation: bounce-slow 3s infinite ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}
+.animate-fadeIn {
+    animation: fadeIn 0.4s ease-out forwards;
+}
+
+.hidden-form {
+    display: none;
+}
+
+/* Custom scrollbar hide just in case */
+::-webkit-scrollbar {
+    display: none;
+}
