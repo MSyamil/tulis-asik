@@ -1,5 +1,7 @@
 <?php
 
-header('Content-Type: text/plain');
+if (!is_dir('/tmp/views')) {
+    mkdir('/tmp/views', 0777, true);
+}
 
-echo 'PHP BERHASIL BERJALAN: ' . PHP_VERSION;
+require __DIR__ . '/../public/index.php';
