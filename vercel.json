@@ -6,12 +6,11 @@
       "runtime": "vercel-php@0.6.2"
     }
   },
-  "buildCommand": "npm run build && mkdir -p dist && cp -r public/build dist/build",
+  "buildCommand": "npm run build && mkdir -p dist && cp -r public/. dist/ && find dist -name '*.php' -delete",
   "outputDirectory": "dist",
   "routes": [
     {
-      "src": "/build/(.*)",
-      "dest": "/build/$1"
+      "handle": "filesystem"
     },
     {
       "src": "/(.*)",

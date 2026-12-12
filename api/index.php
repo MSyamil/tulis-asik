@@ -1,3 +1,5 @@
 <?php
 
-require __DIR__ . '/../public/index.php';
+header('Content-Type: text/plain');
+
+echo 'PHP BERHASIL BERJALAN: ' . PHP_VERSION;
