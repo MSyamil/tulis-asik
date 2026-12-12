@@ -1,10 +1,7 @@
 body {
     font-family: 'Fredoka', 'Comic Sans MS', sans-serif;
-    /* Kunci tinggi layar dan sembunyikan scrollbar */
-    height: 100vh;
-    overflow: hidden;
-    /* Mencegah efek bounce scroll di iOS */
-    overscroll-behavior: none;
+    min-height: 100vh;
+    min-height: 100dvh;
 }
 
 /* Animasi Custom */
@@ -25,10 +22,5 @@ body {
 }
 
 .hidden-form {
-    display: none;
-}
-
-/* Custom scrollbar hide just in case */
-::-webkit-scrollbar {
     display: none;
 }
