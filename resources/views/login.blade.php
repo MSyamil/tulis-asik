@@ -7,7 +7,7 @@
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="{{ asset('css/login.css') }}">
+    <link rel="stylesheet" href="./css/login.css">
 </head>
 <body class="bg-sky-300 w-full relative select-none font-sans flex items-center justify-center">
 
@@ -115,7 +115,7 @@
                 </form>
 
                 <!-- Form Guru -->
-                <form id="form-guru" action="{{ route('guru.login') }}" method="POST" class="space-y-3 md:space-y-4 animate-fadeIn hidden-form w-full">
+                <form id="form-guru" action="{{ route('guru.login') }}" method="POST" class="space-y-3 md:space-y-4 animate-fadeIn w-full" hidden>
                 @csrf 
                 <div class="space-y-1 md:space-y-2">
                     <div class="relative group">
@@ -149,6 +149,6 @@
         </div>
     </div>
 
-    <script src="{{ asset('js/login.js') }}"></script>
+    <script src="./js/login.js"></script>
 </body>
 </html>

@@ -16,15 +16,15 @@ function switchTab(role) {
         tabOrtu.classList.add(...activeTabClass);
         tabGuru.classList.remove(...activeTabClassGuru);
         tabGuru.classList.add(...inactiveTabClass);
-        formOrtu.classList.remove('hidden-form');
-        formGuru.classList.add('hidden-form');
+        formOrtu.hidden = false;
+        formGuru.hidden = true;
     } else {
         tabOrtu.classList.remove(...activeTabClass);
         tabOrtu.classList.add(...inactiveTabClass);
         tabGuru.classList.remove(...inactiveTabClass);
         tabGuru.classList.add(...activeTabClassGuru);
-        formGuru.classList.remove('hidden-form');
-        formOrtu.classList.add('hidden-form');
+        formOrtu.hidden = true;
+        formGuru.hidden = false;
     }
 }
 
