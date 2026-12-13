@@ -18,6 +18,16 @@ class AuthController extends Controller
 
         $student = Student::where('name', $request->childName)->first();
 
+        if (!$student) {
+            $matches = Student::whereRaw('LOWER(name) = LOWER(?)', [$request->childName])
+                ->limit(2)
+                ->get();
+
+            if ($matches->count() === 1) {
+                $student = $matches->first();
+            }
+        }
+
         if ($student) {
             session(['student_id' => $student->id]);
             session(['student_name' => $student->name]);
